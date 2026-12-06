@@ -193,19 +193,11 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   <p class="store-address">32 התעש פינת הפועל</p>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 14 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,733 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 14 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,737 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
   <section class="list">
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=4251039439712&from=yellow-235">מצת אבן</a><small>לעומת אושר עד — כפר סבא: ₪14.90</small></div>
-      </div>
-      <div class="prices">₪4.00 <span class="chip good">-272%</span></div>
-    </div>
-
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
@@ -260,6 +252,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=8000070053472&from=yellow-235">לוואצה א.קלאסיקו 12</a><small>לעומת דור אלון — טשרניחובסקי כ&quot;ס: ₪25.90</small></div>
       </div>
       <div class="prices">₪23.90 <span class="chip good">-8%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/800/007/005/5254/front_it.7.400.jpg" alt="לוואצה קרמה גוסטו 13" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=8000070055254&from=yellow-235">לוואצה קרמה גוסטו 13</a><small>לעומת דור אלון — טשרניחובסקי כ&quot;ס: ₪25.90</small></div>
+      </div>
+      <div class="prices">₪23.90 <span class="chip good">-8%</span></div>
     </div></section>
 
   <h2 class="section-title">הכי יקר כאן</h2>
@@ -307,14 +307,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290105961181&from=yellow-235">משקה פונץ בננה יטבתה</a><small>לעומת אושר עד — כפר סבא: ₪4.90</small></div>
-      </div>
-      <div class="prices">₪13.50 <span class="chip warm">+176%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
         <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/001/023/7531/front_he.3.400.jpg" alt="פפסי משקה קולה מוגז" loading="lazy"></div>
         <div class="name"><a href="/frodo-project/product/?code=7290010237531&from=yellow-235">פפסי משקה קולה מוגז</a><small>לעומת רמי לוי — כפר סבא: ₪3.80</small></div>
       </div>
@@ -327,11 +319,19 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290010237586&from=yellow-235">גזוז בטעם לימון ליים</a><small>לעומת רמי לוי — כפר סבא: ₪3.80</small></div>
       </div>
       <div class="prices">₪10.00 <span class="chip warm">+163%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/846/4208/front_en.3.400.jpg" alt="בירה מכבי 7.9 330 מל" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290008464208&from=yellow-235">בירה מכבי 7.9 330 מל</a><small>לעומת רמי לוי — רוטשילד כפר סבא: ₪6.30</small></div>
+      </div>
+      <div class="prices">₪16.00 <span class="chip warm">+154%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">3,627 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">3,629 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -429,7 +429,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "3,627 מוצרים בקטלוג הסניף";
+  const defaultHint = "3,629 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
