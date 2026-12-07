@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 50 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 3,143 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 49 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 3,144 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -327,15 +327,15 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/001/180/0840/front_en.3.400.jpg" alt="רפי כהן סלט טחינה בל" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=7290011800840&from=140">רפי כהן סלט טחינה בל</a><small>לעומת רמי לוי — כפר סבא: ₪14.90</small></div>
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=8720181482748&from=140">דאו ספריי אקס אקווה</a><small>לעומת קשת טעמים — כפר סבא: ₪15.90</small></div>
       </div>
-      <div class="prices">₪21.90 <span class="chip warm">+47%</span></div>
+      <div class="prices">₪23.50 <span class="chip warm">+48%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">3,201 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">3,202 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "3,201 מוצרים בקטלוג הסניף";
+  const defaultHint = "3,202 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
