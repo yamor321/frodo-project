@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 35 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,199 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 36 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,197 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -216,14 +216,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=4640018993343&from=648">פיניש קוואנטום למדיח30יח</a><small>לעומת דור אלון — טשרניחובסקי כ&quot;ס: ₪47.90</small></div>
       </div>
       <div class="prices">₪35.90 <span class="chip good">-33%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290112914736&from=648">שוק.בייטס חלב אגוזים70גר</a><small>לעומת Yellow — כפר סבא מזרח - עבד: ₪13.90</small></div>
-      </div>
-      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪11.90</span> <span class="ltr">₪8.00</span> <span class="chip good">מבצע עד 04.01.2027</span> <span class="chip good">-17%</span></div>
     </div>
 
     <div class="card spread">
@@ -263,14 +255,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=6291107450193&from=648">לטפה חיייאתי אדפ 100</a><small>לעומת יוחננוף — כפר סבא: ₪69.90</small></div>
-      </div>
-      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪119.00</span> <span class="ltr">₪89.00</span> <span class="chip good">מבצע עד 04.01.2027</span> <span class="chip warm">+70%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
         <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/007/5204/front_he.5.400.jpg" alt="לחמית חיטה מלאה 10*2" loading="lazy"></div>
         <div class="name"><a href="/frodo-project/product/?code=7290000075204&from=648">לחמית חיטה מלאה 10*2</a><small>לעומת רמי לוי — כפר סבא: ₪7.90</small></div>
       </div>
@@ -299,11 +283,19 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290119373352&from=648">פריכיות משולשות תפוא</a><small>לעומת רמי לוי — כפר סבא: ₪4.90</small></div>
       </div>
       <div class="prices">₪8.00 <span class="chip warm">+63%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=8006540716625&from=648">טמפקס טמפונים סופר 1</a><small>לעומת רמי לוי — כפר סבא: ₪15.90</small></div>
+      </div>
+      <div class="prices">₪25.90 <span class="chip warm">+63%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">4,028 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">4,034 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -401,7 +393,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "4,028 מוצרים בקטלוג הסניף";
+  const defaultHint = "4,034 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

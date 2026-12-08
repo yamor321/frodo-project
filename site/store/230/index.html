@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 47 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,502 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 47 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,492 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -208,14 +208,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7296073706427&from=230">שמיר ארוז (ק)</a><small>לעומת שופרסל — אקספרס נחשון כפר סבא: ₪5.90</small></div>
       </div>
       <div class="prices">₪4.90 <span class="chip good">-20%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290010582686&from=230">ליצי ארוז (ק)</a><small>לעומת שופרסל — אקספרס כפר סבא דוכיפת: ₪17.90</small></div>
-      </div>
-      <div class="prices">₪14.90 <span class="chip good">-20%</span></div>
     </div>
 
     <div class="card spread">
@@ -240,6 +232,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290000987255&from=230">תפוח פינקליידי ארגנטינה*</a><small>לעומת שופרסל — אקספרס נחשון כפר סבא: ₪22.90</small></div>
       </div>
       <div class="prices">₪19.90 <span class="chip good">-15%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7296073363200&from=230">מסכה לשיער מוחלק 500 פרל</a><small>לעומת שופרסל — BE כפר סבא צפון: ₪38.90</small></div>
+      </div>
+      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪34.90</span> <span class="ltr">₪29.90</span> <span class="chip good">מבצע עד 02.01.2027</span> <span class="chip good">-11%</span></div>
     </div>
 
     <div class="card spread">
@@ -335,7 +335,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">4,664 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">4,658 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "4,664 מוצרים בקטלוג הסניף";
+  const defaultHint = "4,658 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

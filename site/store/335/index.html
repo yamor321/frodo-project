@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 35 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,708 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 35 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,707 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -224,6 +224,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290000097282&from=335">קרואסון בטעם שוקולד</a><small>לעומת דור אלון — כפר סבא: ₪10.90</small></div>
       </div>
       <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪10.90</span> <span class="ltr">₪7.90</span> <span class="chip good">מבצע עד 02.01.2027</span> <span class="chip good">-0%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=8994692541038&from=335">נייר  קונוס לגלגול 3 KS</a><small>לעומת שופרסל — אקספרס נחשון כפר סבא: ₪8.00</small></div>
+      </div>
+      <div class="prices">₪8.00 <span class="chip good">-0%</span></div>
     </div></section>
 
   <h2 class="section-title">הכי יקר כאן</h2>
@@ -243,6 +251,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290111568961&from=335">בייגלה טבעות עם מלח</a><small>לעומת אושר עד — כפר סבא: ₪8.90</small></div>
       </div>
       <div class="prices">₪15.90 <span class="chip warm">+79%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290117388846&from=335">פדים להסרת איפור בלו</a><small>לעומת אושר עד — כפר סבא: ₪15.90</small></div>
+      </div>
+      <div class="prices">₪25.90 <span class="chip warm">+63%</span></div>
     </div>
 
     <div class="card spread">
@@ -283,19 +299,11 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290000986142&from=335">כוסברה תפזורת (ק)</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪3.90</small></div>
       </div>
       <div class="prices">₪5.90 <span class="chip warm">+51%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290012367717&from=335">קרם ידיים וציפורניים</a><small>לעומת אושר עד — כפר סבא: ₪12.90</small></div>
-      </div>
-      <div class="prices">₪18.90 <span class="chip warm">+47%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">2,770 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">2,769 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -393,7 +401,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "2,770 מוצרים בקטלוג הסניף";
+  const defaultHint = "2,769 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
