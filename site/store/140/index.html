@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 49 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 3,144 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 48 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 3,135 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -229,15 +229,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=835811000853&from=140">סודה לשתייה 100 גרם</a><small>לעומת Yellow — איצטדיון כס - ניתוב: ₪3.90</small></div>
-      </div>
-      <div class="prices">₪2.90 <span class="chip good">-34%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290018441527&from=140">פיינט חלב ודבש 500 מ&quot;ל</a><small>לעומת Yellow — איצטדיון כס - ניתוב: ₪36.90</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290018441527&from=140">פיינט חלב ודבש 500 מ&quot;ל</a><small>לעומת Yellow — שרונים- לירון גרינבר: ₪36.90</small></div>
       </div>
       <div class="prices">₪27.90 <span class="chip good">-32%</span></div>
     </div>
@@ -264,6 +256,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=88801124&from=140">מצת קליפר  יח</a><small>לעומת טיב טעם — כפר סבא הירוקה: ₪6.90</small></div>
       </div>
       <div class="prices">₪5.50 <span class="chip good">-25%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290019489825&from=140">ספרי הגנה מהשמש300 SPF50</a><small>לעומת שופרסל — BE כפר סבא צפון: ₪59.90</small></div>
+      </div>
+      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪49.90</span> <span class="ltr">₪19.90</span> <span class="chip good">מבצע עד 02.01.2027</span> <span class="chip good">-20%</span></div>
     </div></section>
 
   <h2 class="section-title">הכי יקר כאן</h2>
@@ -335,7 +335,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">3,202 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">3,195 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "3,202 מוצרים בקטלוג הסניף";
+  const defaultHint = "3,195 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
