@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 8 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,796 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 9 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,801 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -212,14 +212,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290000318677&from=845">סלמי סרוולט יחיעם 15</a><small>לעומת אושר עד — כפר סבא: ₪7.90</small></div>
       </div>
       <div class="prices">₪35.50 <span class="chip warm">+349%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/412/7817/front_en.3.400.jpg" alt="גבינה 9% תנובה 500 ג" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=7290004127817&from=845">גבינה 9% תנובה 500 ג</a><small>לעומת אושר עד — כפר סבא: ₪3.90</small></div>
-      </div>
-      <div class="prices">₪13.90 <span class="chip warm">+256%</span></div>
     </div>
 
     <div class="card spread">
@@ -264,15 +256,23 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/011/567/8376/front_en.3.400.jpg" alt="מעדן הגולן שוקולד 12" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=7290115678376&from=845">מעדן הגולן שוקולד 12</a><small>לעומת אושר עד — כפר סבא: ₪1.90</small></div>
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290019226796&from=845">פילה אמנון תומר עם ע</a><small>לעומת אושר עד — כפר סבא: ₪14.90</small></div>
       </div>
-      <div class="prices">₪4.20 <span class="chip warm">+121%</span></div>
+      <div class="prices">₪32.90 <span class="chip warm">+121%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/010/239/8560/front_en.12.400.jpg" alt="משקה שוקו טרה 1 ליטר" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290102398560&from=845">משקה שוקו טרה 1 ליטר</a><small>לעומת אושר עד — כפר סבא: ₪7.90</small></div>
+      </div>
+      <div class="prices">₪16.50 <span class="chip warm">+109%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">2,855 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">2,857 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -370,7 +370,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "2,855 מוצרים בקטלוג הסניף";
+  const defaultHint = "2,857 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

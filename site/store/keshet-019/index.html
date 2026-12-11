@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 60 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 6,206 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 60 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 6,267 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -245,25 +245,25 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290017888347&from=keshet-019">מים מינרליים בקבוק ס</a><small>לעומת Yellow — כפר סבא מזרח - עבד: ₪9.00</small></div>
+      </div>
+      <div class="prices">₪3.90 <span class="chip good">-131%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/032/7242/front_en.3.400.jpg" alt="סודה נביעות אפרסק בק" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290000327242&from=keshet-019">סודה נביעות אפרסק בק</a><small>לעומת Yellow — כפר סבא מזרח - עבד: ₪8.50</small></div>
+      </div>
+      <div class="prices">₪3.90 <span class="chip good">-118%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290000327587&from=keshet-019">בירה גולדסטאר 250 מל</a><small>לעומת Yellow — כפר סבא מזרח - עבד: ₪14.90</small></div>
       </div>
       <div class="prices">₪6.90 <span class="chip good">-116%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290008464109&from=keshet-019">בירה גולדסטאר לא מסו</a><small>לעומת Yellow — כפר סבא מזרח - עבד: ₪17.00</small></div>
-      </div>
-      <div class="prices">₪7.90 <span class="chip good">-115%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290006644480&from=keshet-019">משקה תפוזינה תפוזים</a><small>לעומת Yellow — כפר סבא מזרח - עבד: ₪10.00</small></div>
-      </div>
-      <div class="prices">₪4.90 <span class="chip good">-104%</span></div>
     </div></section>
 
   <h2 class="section-title">הכי יקר כאן</h2>
@@ -335,7 +335,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">20,069 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">20,054 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "20,069 מוצרים בקטלוג הסניף";
+  const defaultHint = "20,054 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
