@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 25 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,048 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 25 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,052 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -224,6 +224,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290005803628&from=375">קרחון מלון</a><small>לעומת Yellow — שרונים- לירון גרינבר: ₪5.90</small></div>
       </div>
       <div class="prices">₪4.50 <span class="chip good">-31%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290000987460&from=375">מלפפון מובחר</a><small>לעומת שופרסל — אקספרס הכרמל כפר סבא: ₪12.90</small></div>
+      </div>
+      <div class="prices">₪9.90 <span class="chip good">-30%</span></div>
     </div>
 
     <div class="card spread">
@@ -256,14 +264,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290121290555&from=375">וינסטון קומפקט ברי פאקט</a><small>לעומת שופרסל — שופרסל ONLINE: ₪405.00</small></div>
       </div>
       <div class="prices">₪395.00 <span class="chip good">-3%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290000302027&from=375">טיים רד פאקט</a><small>לעומת שופרסל — שופרסל ONLINE: ₪415.00</small></div>
-      </div>
-      <div class="prices">₪405.00 <span class="chip good">-2%</span></div>
     </div></section>
 
   <h2 class="section-title">הכי יקר כאן</h2>
@@ -335,7 +335,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">4,157 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">4,162 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "4,157 מוצרים בקטלוג הסניף";
+  const defaultHint = "4,162 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
