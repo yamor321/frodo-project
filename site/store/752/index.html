@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 13 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,704 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 13 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,702 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -221,6 +221,22 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   <h2 class="section-title">הכי יקר כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה גבוה משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
   <section class="list">
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290110119379&from=752">פריגת קליר בטעם אננס</a><small>לעומת אושר עד — כפר סבא: ₪1.90</small></div>
+      </div>
+      <div class="prices">₪10.90 <span class="chip warm">+474%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290110119355&from=752">פריגת קליר בטעם ענבי</a><small>לעומת אושר עד — כפר סבא: ₪1.90</small></div>
+      </div>
+      <div class="prices">₪10.90 <span class="chip warm">+474%</span></div>
+    </div>
+
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
@@ -267,27 +283,11 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290017812069&from=752">יין אקסלנס ריזלינג ש</a><small>לעומת אושר עד — כפר סבא: ₪19.90</small></div>
       </div>
       <div class="prices">₪34.70 <span class="chip warm">+74%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7296073404729&from=752">אטריות אורז דקות 400ג FU</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪6.90</small></div>
-      </div>
-      <div class="prices">₪11.90 <span class="chip warm">+72%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290112494832&from=752">תרחיץ פנים לעור רגיל</a><small>לעומת רמי לוי — כפר סבא: ₪13.90</small></div>
-      </div>
-      <div class="prices">₪23.90 <span class="chip warm">+72%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">2,762 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">2,763 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -385,7 +385,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "2,762 מוצרים בקטלוג הסניף";
+  const defaultHint = "2,763 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
