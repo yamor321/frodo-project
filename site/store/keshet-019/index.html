@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 60 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 6,269 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 60 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 6,263 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -271,14 +271,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   <section class="list">
     <div class="card spread">
       <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/800/226/700/2416/front_fr.8.400.jpg" alt="חטיפי קרח פולרטי בטע" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=8002267002416&from=keshet-019">חטיפי קרח פולרטי בטע</a><small>לעומת אושר עד — כפר סבא: ₪3.90</small></div>
-      </div>
-      <div class="prices">₪11.90 <span class="chip warm">+205%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
         <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290122590685&from=keshet-019">קרם קוקוס שקדיה 400 מ&quot;ל</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪6.90</small></div>
       </div>
@@ -331,11 +323,19 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290111348471&from=keshet-019">סנדוויצון מעוצב ניק</a><small>לעומת יוחננוף — כפר סבא: ₪10.90</small></div>
       </div>
       <div class="prices">₪16.90 <span class="chip warm">+55%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/750/954/607/1909/front_en.4.400.jpg" alt="דאודורנט ספריי ספיד" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7509546071909&from=keshet-019">דאודורנט ספריי ספיד</a><small>לעומת יוחננוף — כפר סבא: ₪12.90</small></div>
+      </div>
+      <div class="prices">₪19.90 <span class="chip warm">+54%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">20,107 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">20,090 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "20,107 מוצרים בקטלוג הסניף";
+  const defaultHint = "20,090 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

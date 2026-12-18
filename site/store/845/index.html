@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 9 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,795 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 9 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,791 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -208,18 +208,18 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   <section class="list">
     <div class="card spread">
       <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/031/8677/front_en.3.400.jpg" alt="סלמי סרוולט יחיעם 15" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=7290000318677&from=845">סלמי סרוולט יחיעם 15</a><small>לעומת אושר עד — כפר סבא: ₪7.90</small></div>
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=8002267011753&from=845">חטיפי קרח פולרטי דול</a><small>לעומת אושר עד — כפר סבא: ₪1.90</small></div>
       </div>
-      <div class="prices">₪35.50 <span class="chip warm">+349%</span></div>
+      <div class="prices">₪13.90 <span class="chip warm">+632%</span></div>
     </div>
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=8002267011753&from=845">חטיפי קרח פולרטי דול</a><small>לעומת אושר עד — כפר סבא: ₪4.90</small></div>
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/031/8677/front_en.3.400.jpg" alt="סלמי סרוולט יחיעם 15" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290000318677&from=845">סלמי סרוולט יחיעם 15</a><small>לעומת אושר עד — כפר סבא: ₪7.90</small></div>
       </div>
-      <div class="prices">₪13.90 <span class="chip warm">+184%</span></div>
+      <div class="prices">₪35.50 <span class="chip warm">+349%</span></div>
     </div>
 
     <div class="card spread">
@@ -249,14 +249,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290000521404&from=845">יין סגל מרום גליל קב</a><small>לעומת אושר עד — כפר סבא: ₪20.10</small></div>
-      </div>
-      <div class="prices">₪45.90 <span class="chip warm">+128%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290019226796&from=845">פילה אמנון תומר עם ע</a><small>לעומת אושר עד — כפר סבא: ₪14.90</small></div>
       </div>
       <div class="prices">₪32.90 <span class="chip warm">+121%</span></div>
@@ -268,11 +260,19 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290102398560&from=845">משקה שוקו טרה 1 ליטר</a><small>לעומת אושר עד — כפר סבא: ₪7.90</small></div>
       </div>
       <div class="prices">₪16.50 <span class="chip warm">+109%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/231/9023/front_fr.3.400.jpg" alt="סוכר וניל 10 יח" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290002319023&from=845">סוכר וניל 10 יח</a><small>לעומת יוחננוף — כפר סבא: ₪1.90</small></div>
+      </div>
+      <div class="prices">₪3.90 <span class="chip warm">+105%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">2,852 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">2,849 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -370,7 +370,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "2,852 מוצרים בקטלוג הסניף";
+  const defaultHint = "2,849 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

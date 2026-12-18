@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 25 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,047 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 24 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,042 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -271,26 +271,10 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   <section class="list">
     <div class="card spread">
       <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290118428350&from=375">במבה מאנצ&#x27; בטעם ברבי</a><small>לעומת אושר עד — כפר סבא: ₪1.90</small></div>
-      </div>
-      <div class="prices">₪13.50 <span class="chip warm">+611%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
         <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/031/9063/front_en.3.400.jpg" alt="כתף בקר מפולפל יחיעם" loading="lazy"></div>
         <div class="name"><a href="/frodo-project/product/?code=7290000319063&from=375">כתף בקר מפולפל יחיעם</a><small>לעומת אושר עד — כפר סבא: ₪7.90</small></div>
       </div>
       <div class="prices">₪35.50 <span class="chip warm">+349%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=8720181483219&from=375">דאודורנט אקס פרימיום</a><small>לעומת אושר עד — כפר סבא: ₪5.90</small></div>
-      </div>
-      <div class="prices">₪23.50 <span class="chip warm">+298%</span></div>
     </div>
 
     <div class="card spread">
@@ -331,11 +315,27 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290000461656&from=375">בייגלה מקלות 400 גרם</a><small>לעומת רמי לוי — כפר סבא: ₪9.90</small></div>
       </div>
       <div class="prices">₪16.90 <span class="chip warm">+71%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290004199203&from=375">קיסמי שיניים מבמבוק</a><small>לעומת יוחננוף — כפר סבא: ₪3.50</small></div>
+      </div>
+      <div class="prices">₪5.90 <span class="chip warm">+69%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290010632787&from=375">צימרוני אוזניים עץ 3</a><small>לעומת יוחננוף — כפר סבא: ₪3.50</small></div>
+      </div>
+      <div class="prices">₪5.90 <span class="chip warm">+69%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">4,158 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">4,156 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "4,158 מוצרים בקטלוג הסניף";
+  const defaultHint = "4,156 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
