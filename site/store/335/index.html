@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 35 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,708 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 34 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,704 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -205,17 +205,25 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290121290272&from=335">אל די כחול חפיסה</a><small>לעומת Yellow — איצטדיון כס - ניתוב: ₪40.00</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290115190083&from=335">מרלבורו גולד קצר פאקט</a><small>לעומת שופרסל — שופרסל ONLINE: ₪470.00</small></div>
       </div>
-      <div class="prices">₪38.00 <span class="chip good">-5%</span></div>
+      <div class="prices">₪465.00 <span class="chip good">-1%</span></div>
     </div>
 
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290121290302&from=335">אל די ארוך חפיסה</a><small>לעומת Yellow — איצטדיון כס - ניתוב: ₪40.00</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=5208049001841&from=335">פאלמאל דמי קפסולה חפיסה</a><small>לעומת שופרסל — אקספרס כפר סבא דוכיפת: ₪37.50</small></div>
       </div>
-      <div class="prices">₪38.00 <span class="chip good">-5%</span></div>
+      <div class="prices">₪37.50 <span class="chip good">-0%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290121290302&from=335">אל די ארוך חפיסה</a><small>לעומת שופרסל — אקספרס כפר סבא דוכיפת: ₪38.00</small></div>
+      </div>
+      <div class="prices">₪38.00 <span class="chip good">-0%</span></div>
     </div>
 
     <div class="card spread">
@@ -279,23 +287,23 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290112346797&from=335">אקטיביה שיבולת שועל</a><small>לעומת רמי לוי — כפר סבא: ₪4.70</small></div>
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/011/233/6644/front_en.3.400.jpg" alt="סוכריות לל&quot;ס בטעם לי" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290112336644&from=335">סוכריות לל&quot;ס בטעם לי</a><small>לעומת רמי לוי — כפר סבא: ₪7.90</small></div>
       </div>
-      <div class="prices">₪6.50 <span class="chip warm">+38%</span></div>
+      <div class="prices">₪11.90 <span class="chip warm">+51%</span></div>
     </div>
 
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290019750857&from=335">גל ניקוי אסלה לימון60מ&quot;ל</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪5.90</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290112346797&from=335">אקטיביה שיבולת שועל</a><small>לעומת רמי לוי — כפר סבא: ₪4.70</small></div>
       </div>
-      <div class="prices">₪7.90 <span class="chip warm">+34%</span></div>
+      <div class="prices">₪6.50 <span class="chip warm">+38%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">2,770 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">2,772 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -393,7 +401,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "2,770 מוצרים בקטלוג הסניף";
+  const defaultHint = "2,772 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
