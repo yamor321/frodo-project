@@ -1,0 +1,72 @@
+{
+  "dor-alon": {
+    "host": "https://url.publishedprices.co.il",
+    "username": "doralon",
+    "ok": false,
+    "failed_at": "login",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by ConnectTimeoutError(<HTTPSConnection(host='url.publishedprices.co.il', port=443) at 0x7fd9bccf5490>, 'Connection to url.publishedprices.co.il timed out. (connect timeout=30)'))"
+  },
+  "yohananof": {
+    "host": "https://url.publishedprices.co.il",
+    "username": "yohananof",
+    "ok": false,
+    "failed_at": "login",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by ConnectTimeoutError(<HTTPSConnection(host='url.publishedprices.co.il', port=443) at 0x7fd9bc7a9730>, 'Connection to url.publishedprices.co.il timed out. (connect timeout=30)'))"
+  },
+  "tiv-taam": {
+    "host": "https://url.publishedprices.co.il",
+    "username": "TivTaam",
+    "ok": false,
+    "failed_at": "login",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by ConnectTimeoutError(<HTTPSConnection(host='url.publishedprices.co.il', port=443) at 0x7fd9bcf280b0>, 'Connection to url.publishedprices.co.il timed out. (connect timeout=30)'))"
+  },
+  "rami-levy": {
+    "host": "https://url.publishedprices.co.il",
+    "username": "RamiLevi",
+    "ok": false,
+    "failed_at": "login",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by ConnectTimeoutError(<HTTPSConnection(host='url.publishedprices.co.il', port=443) at 0x7fd9bc7abda0>, 'Connection to url.publishedprices.co.il timed out. (connect timeout=30)'))"
+  },
+  "osher-ad": {
+    "host": "https://url.publishedprices.co.il",
+    "username": "osherad",
+    "ok": false,
+    "failed_at": "login",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by ConnectTimeoutError(<HTTPSConnection(host='url.publishedprices.co.il', port=443) at 0x7fd9bc7abf20>, 'Connection to url.publishedprices.co.il timed out. (connect timeout=30)'))"
+  },
+  "yellow": {
+    "host": "https://url.publishedprices.co.il",
+    "username": "Paz_bo",
+    "ok": false,
+    "failed_at": "login",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by ConnectTimeoutError(<HTTPSConnection(host='url.publishedprices.co.il', port=443) at 0x7fd9bc3d37d0>, 'Connection to url.publishedprices.co.il timed out. (connect timeout=30)'))"
+  },
+  "keshet": {
+    "host": "https://url.publishedprices.co.il",
+    "username": "Keshet",
+    "ok": false,
+    "failed_at": "login",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by ConnectTimeoutError(<HTTPSConnection(host='url.publishedprices.co.il', port=443) at 0x7fd9bc32bf80>, 'Connection to url.publishedprices.co.il timed out. (connect timeout=30)'))"
+  },
+  "salach-dabach": {
+    "host": "https://url.publishedprices.co.il",
+    "username": "SalachD",
+    "ok": false,
+    "failed_at": "login",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by ConnectTimeoutError(<HTTPSConnection(host='url.publishedprices.co.il', port=443) at 0x7fd9bcf280b0>, 'Connection to url.publishedprices.co.il timed out. (connect timeout=30)'))"
+  },
+  "stop-market": {
+    "host": "https://url.publishedprices.co.il",
+    "username": "Stop_Market",
+    "ok": false,
+    "failed_at": "login",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by ConnectTimeoutError(<HTTPSConnection(host='url.publishedprices.co.il', port=443) at 0x7fd9bc328200>, 'Connection to url.publishedprices.co.il timed out. (connect timeout=30)'))"
+  },
+  "fresh-market": {
+    "host": "https://url.publishedprices.co.il",
+    "username": "freshmarket",
+    "ok": false,
+    "failed_at": "login",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='url.publishedprices.co.il', port=443): Max retries exceeded with url: /login (Caused by ConnectTimeoutError(<HTTPSConnection(host='url.publishedprices.co.il', port=443) at 0x7fd9bc328a70>, 'Connection to url.publishedprices.co.il timed out. (connect timeout=30)'))"
+  }
+}
