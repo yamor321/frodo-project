@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 16 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,219 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 16 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,207 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -208,14 +208,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=50000577972&from=394">פריסקיז טייסטי טונה156ג</a><small>לעומת דור אלון — טשרניחובסקי כ&quot;ס: ₪6.90</small></div>
       </div>
       <div class="prices">₪6.90 <span class="chip good">-0%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=8595657305575&from=394">פיין קט 415 גרם בקר</a><small>לעומת טיב טעם — כפר סבא הירוקה: ₪4.90</small></div>
-      </div>
-      <div class="prices">₪4.90 <span class="chip good">-0%</span></div>
     </div></section>
 
   <h2 class="section-title">הכי יקר כאן</h2>
@@ -256,6 +248,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7297488199682&from=394">דגש-קמח כוסמת 500 גרם</a><small>לעומת שוק העיר — כפר סבא מזרח: ₪10.90</small></div>
+      </div>
+      <div class="prices">₪19.90 <span class="chip warm">+83%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290107978453&from=394">קראנצוס גריל 55 גרם</a><small>לעומת יוחננוף — כפר סבא: ₪2.20</small></div>
       </div>
       <div class="prices">₪4.00 <span class="chip warm">+82%</span></div>
@@ -275,19 +275,11 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290111930805&from=394">קראנצוס ברביקיו 55 ג</a><small>לעומת יוחננוף — כפר סבא: ₪2.20</small></div>
       </div>
       <div class="prices">₪4.00 <span class="chip warm">+82%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/611/800/006/1090/front_he.20.400.jpg" alt="סרדין מרוקאי בשמן סו" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=6118000061090&from=394">סרדין מרוקאי בשמן סו</a><small>לעומת קשת טעמים — כפר סבא: ₪4.90</small></div>
-      </div>
-      <div class="prices">₪8.90 <span class="chip warm">+82%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">4,373 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">4,362 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -385,7 +377,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "4,373 מוצרים בקטלוג הסניף";
+  const defaultHint = "4,362 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
