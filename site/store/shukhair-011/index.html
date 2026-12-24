@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 60 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 3,467 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 60 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 3,440 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -271,14 +271,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   <section class="list">
     <div class="card spread">
       <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/010/665/3689/front_uk.3.400.jpg" alt="לקט לסלט אסייתי טעם" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=7290106653689&from=shukhair-011">לקט לסלט אסייתי טעם</a><small>לעומת קשת טעמים — כפר סבא: ₪6.90</small></div>
-      </div>
-      <div class="prices">₪13.90 <span class="chip warm">+101%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
         <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290003121083&from=shukhair-011">מגיק בשקית טעם בשר 8</a><small>לעומת יוחננוף — כפר סבא: ₪2.50</small></div>
       </div>
@@ -319,23 +311,31 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=8002100252015&from=shukhair-011">הכדור המבשם מבוסס שח</a><small>לעומת קשת טעמים — כפר סבא: ₪17.90</small></div>
-      </div>
-      <div class="prices">₪29.90 <span class="chip warm">+67%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
         <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/012/278/0314/front_ru.4.400.jpg" alt="חומוס אבו מרוואן צבר" loading="lazy"></div>
         <div class="name"><a href="/frodo-project/product/?code=7290122780314&from=shukhair-011">חומוס אבו מרוואן צבר</a><small>לעומת יוחננוף — כפר סבא: ₪7.90</small></div>
       </div>
       <div class="prices">₪12.90 <span class="chip warm">+63%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290019635871&from=shukhair-011">פרוסות קשקבל24% 150גר גד</a><small>לעומת שופרסל — יוניברס גזית כ&quot;ס- ויצמן: ₪16.80</small></div>
+      </div>
+      <div class="prices">₪27.20 <span class="chip warm">+62%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290002026587&from=shukhair-011">וופל בלגי מיני פרווה</a><small>לעומת יוחננוף — כפר סבא: ₪13.90</small></div>
+      </div>
+      <div class="prices">₪21.90 <span class="chip warm">+58%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">5,749 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">5,713 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "5,749 מוצרים בקטלוג הסניף";
+  const defaultHint = "5,713 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

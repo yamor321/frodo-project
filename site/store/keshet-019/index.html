@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 69 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 5,290 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 69 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 5,293 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -260,10 +260,10 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290119372768&from=keshet-019">חטיף מילקי 37 גר</a><small>לעומת דור אלון — כפר סבא: ₪10.90</small></div>
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/233/1018/front_he.4.400.jpg" alt="מים מינירלים נביעות" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290002331018&from=keshet-019">מים מינירלים נביעות</a><small>לעומת דור אלון — כפר סבא: ₪8.90</small></div>
       </div>
-      <div class="prices">₪4.90 <span class="chip good">-122%</span></div>
+      <div class="prices">₪3.90 <span class="chip good">-128%</span></div>
     </div></section>
 
   <h2 class="section-title">הכי יקר כאן</h2>
@@ -275,6 +275,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290122590685&from=keshet-019">קרם קוקוס שקדיה 400 מ&quot;ל</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪6.90</small></div>
       </div>
       <div class="prices">₪14.90 <span class="chip warm">+116%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=8718951690332&from=keshet-019">מברש.שיניים גנטל קלין 3י</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪17.90</small></div>
+      </div>
+      <div class="prices">₪32.90 <span class="chip warm">+84%</span></div>
     </div>
 
     <div class="card spread">
@@ -323,19 +331,11 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7509546071909&from=keshet-019">דאודורנט ספריי ספיד</a><small>לעומת יוחננוף — כפר סבא: ₪12.90</small></div>
       </div>
       <div class="prices">₪19.90 <span class="chip warm">+54%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290000244761&from=keshet-019">קרם ידיים ולוטה 100</a><small>לעומת יוחננוף — כפר סבא: ₪9.90</small></div>
-      </div>
-      <div class="prices">₪13.90 <span class="chip warm">+40%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">20,172 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">20,176 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "20,172 מוצרים בקטלוג הסניף";
+  const defaultHint = "20,176 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

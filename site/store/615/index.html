@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 54 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,268 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 54 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,266 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -287,14 +287,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=33200004165&from=615">כדוריות בושם עוצמתיות לכביסה כחול 510 גרם ODOR BLASTERS</a><small>לעומת שוק העיר — כפר סבא מזרח: ₪49.90</small></div>
-      </div>
-      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪69.90</span> <span class="ltr">₪30.00</span> <span class="chip good">מבצע עד 04.01.2027</span> <span class="chip warm">+40%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
         <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/011/234/0122/front_en.10.400.jpg" alt="פריכיות 3 דגנים אנרג" loading="lazy"></div>
         <div class="name"><a href="/frodo-project/product/?code=7290112340122&from=615">פריכיות 3 דגנים אנרג</a><small>לעומת יוחננוף — כפר סבא: ₪11.90</small></div>
       </div>
@@ -319,8 +311,8 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/401/440/090/4390/front_en.10.400.jpg" alt="סוכריות קרמל 325 גרם" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=4014400904390&from=615">סוכריות קרמל 325 גרם</a><small>לעומת יוחננוף — כפר סבא: ₪18.90</small></div>
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/401/440/090/4390/front_en.10.400.jpg" alt="סוכריות שטורק וולמילש 325 גרם" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=4014400904390&from=615">סוכריות שטורק וולמילש 325 גרם</a><small>לעומת שוק העיר — כפר סבא מזרח: ₪18.90</small></div>
       </div>
       <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪22.50</span> <span class="ltr">₪15.00</span> <span class="chip good">מבצע עד 04.01.2027</span> <span class="chip warm">+19%</span></div>
     </div>
@@ -331,11 +323,19 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7622202269738&from=615">מילקה</a><small>לעומת יוחננוף — כפר סבא: ₪8.90</small></div>
       </div>
       <div class="prices">₪10.20 <span class="chip warm">+15%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290015968102&from=615">קיסמי שיניים רפואיים</a><small>לעומת יוחננוף — כפר סבא: ₪14.90</small></div>
+      </div>
+      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪16.90</span> <span class="ltr">₪10.00</span> <span class="chip good">מבצע עד 04.01.2027</span> <span class="chip warm">+13%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">5,834 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">5,853 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "5,834 מוצרים בקטלוג הסניף";
+  const defaultHint = "5,853 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
