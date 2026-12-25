@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 76 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 7,666 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 76 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 7,665 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -237,6 +237,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=8714789177229&from=259">4 מב.קולגייט אקסטרה קלין</a><small>לעומת דור אלון — כפר סבא: ₪18.90</small></div>
+      </div>
+      <div class="prices">₪9.90 <span class="chip good">-91%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290018732601&from=259">מארז אבוקדו בשל</a><small>לעומת קשת טעמים — כפר סבא: ₪17.90</small></div>
       </div>
       <div class="prices">₪9.90 <span class="chip good">-81%</span></div>
@@ -245,23 +253,15 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290014462342&from=259">מארז אבוקדו בשל האס</a><small>לעומת קשת טעמים — כפר סבא: ₪17.90</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290011128005&from=259">גזר ארוז</a><small>לעומת שופרסל — אקספרס נחשון כפר סבא: ₪6.90</small></div>
       </div>
-      <div class="prices">₪9.90 <span class="chip good">-81%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/010/793/6958/front_en.6.400.jpg" alt="עד חצות אצבעות 125 גרם" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=7290107936958&from=259">עד חצות אצבעות 125 גרם</a><small>לעומת דור אלון — כפר סבא: ₪24.90</small></div>
-      </div>
-      <div class="prices">₪13.90 <span class="chip good">-79%</span></div>
+      <div class="prices">₪3.90 <span class="chip good">-77%</span></div>
     </div>
 
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290011128005&from=259">גזר ארוז</a><small>לעומת שופרסל — אקספרס נחשון כפר סבא: ₪6.90</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290018825006&from=259">גזר ארוז</a><small>לעומת שופרסל — אקספרס נחשון כפר סבא: ₪6.90</small></div>
       </div>
       <div class="prices">₪3.90 <span class="chip good">-77%</span></div>
     </div></section>
@@ -335,7 +335,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">8,851 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">8,842 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "8,851 מוצרים בקטלוג הסניף";
+  const defaultHint = "8,842 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
