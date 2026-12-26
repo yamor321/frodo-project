@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 19 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,021 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 19 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,018 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -239,14 +239,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/001/023/7562/front_he.3.400.jpg" alt="מירנדה בקבוק 500 מ&quot;ל" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=7290010237562&from=682">מירנדה בקבוק 500 מ&quot;ל</a><small>לעומת יוחננוף — כפר סבא: ₪3.90</small></div>
-      </div>
-      <div class="prices">₪7.20 <span class="chip warm">+85%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
         <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290116533735&from=682">דאו רקסונה ספריי אינ</a><small>לעומת יוחננוף — כפר סבא: ₪10.90</small></div>
       </div>
@@ -275,11 +267,19 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290000073750&from=682">מנה חמה נודלס בטעם ע</a><small>לעומת יוחננוף — כפר סבא: ₪5.50</small></div>
       </div>
       <div class="prices">₪9.90 <span class="chip warm">+80%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/007/3767/front_en.3.400.jpg" alt="מנה חמה נודלס בטעם ב" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290000073767&from=682">מנה חמה נודלס בטעם ב</a><small>לעומת יוחננוף — כפר סבא: ₪5.50</small></div>
+      </div>
+      <div class="prices">₪9.90 <span class="chip warm">+80%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">3,349 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">3,348 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -377,7 +377,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "3,349 מוצרים בקטלוג הסניף";
+  const defaultHint = "3,348 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

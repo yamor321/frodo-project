@@ -221,9 +221,9 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=30107014&from=375">נייר גלגול גדול+פילטר יח</a><small>לעומת דור אלון — כפר סבא: ₪10.00</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=30107014&from=375">נייר גלגול גדול+פילטר יח</a><small>לעומת וולט מרקט — וולט מרקט | כפר סבא: ₪9.90</small></div>
       </div>
-      <div class="prices">₪8.00 <span class="chip good">-25%</span></div>
+      <div class="prices">₪8.00 <span class="chip good">-24%</span></div>
     </div>
 
     <div class="card spread">
@@ -296,14 +296,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290010650293&from=375">בצלצלי שאלוט מקולף א</a><small>לעומת קשת טעמים — כפר סבא: ₪12.90</small></div>
-      </div>
-      <div class="prices">₪21.90 <span class="chip warm">+70%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290004199203&from=375">קיסמי שיניים מבמבוק</a><small>לעומת יוחננוף — כפר סבא: ₪3.50</small></div>
       </div>
       <div class="prices">₪5.90 <span class="chip warm">+69%</span></div>
@@ -331,11 +323,19 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290111566127&from=375">*מבצע* אוראו מיני סנ</a><small>לעומת יוחננוף — כפר סבא: ₪17.90</small></div>
       </div>
       <div class="prices">₪28.90 <span class="chip warm">+61%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=4820077161918&from=375">גלידת שמנת משובחת MACARON וניל &amp; קרמל מל</a><small>לעומת טיב טעם — כפר סבא הירוקה: ₪24.90</small></div>
+      </div>
+      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪39.90</span> <span class="ltr">₪22.90</span> <span class="chip good">מבצע עד 02.01.2027</span> <span class="chip warm">+60%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">4,139 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">4,142 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "4,139 מוצרים בקטלוג הסניף";
+  const defaultHint = "4,142 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 37 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,104 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 37 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,102 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -247,6 +247,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/001/011/7864/front_he.3.400.jpg" alt="דוריטוס חריף אש 70 ג" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290010117864&from=648">דוריטוס חריף אש 70 ג</a><small>לעומת יוחננוף — כפר סבא: ₪4.00</small></div>
+      </div>
+      <div class="prices">₪6.90 <span class="chip warm">+73%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
         <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=16000548503&from=648">קראנצי חטיף שיבולת</a><small>לעומת יוחננוף — כפר סבא: ₪14.90</small></div>
       </div>
@@ -276,19 +284,11 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290000075204&from=648">לחמית חיטה מלאה 250</a><small>לעומת קשת טעמים — כפר סבא: ₪8.50</small></div>
       </div>
       <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪13.20</span> <span class="ltr">₪10.00</span> <span class="chip good">מבצע עד 04.01.2027</span> <span class="chip warm">+55%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/010/657/2027/front_en.3.400.jpg" alt="לחמית קרקר חמישה דגנ" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=7290106572027&from=648">לחמית קרקר חמישה דגנ</a><small>לעומת קשת טעמים — כפר סבא: ₪8.50</small></div>
-      </div>
-      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪13.20</span> <span class="ltr">₪10.00</span> <span class="chip good">מבצע עד 04.01.2027</span> <span class="chip warm">+55%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">4,012 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">4,005 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -386,7 +386,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "4,012 מוצרים בקטלוג הסניף";
+  const defaultHint = "4,005 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

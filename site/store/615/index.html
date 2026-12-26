@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 54 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,283 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 54 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,284 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -253,7 +253,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=8901030907852&from=615">אקס דאו ספריי דארק 150מל</a><small>לעומת דור אלון — כפר סבא: ₪19.90</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=8901030907883&from=615">אקס דאו ספריי אמבר 150מל</a><small>לעומת דור אלון — טשרניחובסקי כ&quot;ס: ₪19.90</small></div>
       </div>
       <div class="prices">₪16.00 <span class="chip good">-24%</span></div>
     </div>
@@ -261,7 +261,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=8901030907876&from=615">אקס דאו ספריי גולד 150מל</a><small>לעומת דור אלון — כפר סבא: ₪19.90</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=8901030907951&from=615">דאו ספריי אינטנס 150מל</a><small>לעומת דור אלון — טשרניחובסקי כ&quot;ס: ₪19.90</small></div>
       </div>
       <div class="prices">₪16.00 <span class="chip good">-24%</span></div>
     </div></section>
@@ -269,14 +269,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   <h2 class="section-title">הכי יקר כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה גבוה משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
   <section class="list">
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=90486869&from=615">משקה רד בול</a><small>לעומת יוחננוף — כפר סבא: ₪5.90</small></div>
-      </div>
-      <div class="prices">₪9.20 <span class="chip warm">+56%</span></div>
-    </div>
-
     <div class="card spread">
       <div class="info">
         <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/807/680/815/0072/front_fr.365.400.jpg" alt="ספגטי מס 7 500 גרם" loading="lazy"></div>
@@ -327,6 +319,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/449/2762/front_en.3.400.jpg" alt="נשנושים תירס 325 גרם" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290004492762&from=615">נשנושים תירס 325 גרם</a><small>לעומת יוחננוף — כפר סבא: ₪13.90</small></div>
+      </div>
+      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪18.50</span> <span class="ltr">₪13.90</span> <span class="chip good">מבצע עד 04.01.2027</span> <span class="chip warm">+33%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
         <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290019489719&from=615">ספרי הגנה מהשמש200 SPF30</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪39.90</small></div>
       </div>
@@ -335,7 +335,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">5,839 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">5,854 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "5,839 מוצרים בקטלוג הסניף";
+  const defaultHint = "5,854 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
