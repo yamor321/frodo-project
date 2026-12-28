@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 69 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 5,320 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 69 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 5,306 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -224,14 +224,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290000066318&from=keshet-019">במבה 80 גר</a><small>לעומת דור אלון — כפר סבא: ₪9.90</small></div>
       </div>
       <div class="prices">₪3.80 <span class="chip good">-161%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290118484066&from=keshet-019">משקה אנרגיה בלו בטעם</a><small>לעומת דור אלון — כפר סבא: ₪9.90</small></div>
-      </div>
-      <div class="prices">₪3.90 <span class="chip good">-154%</span></div>
     </div>
 
     <div class="card spread">
@@ -264,6 +256,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290014791626&from=keshet-019">סודה שוופס נענע ליים</a><small>לעומת דור אלון — כפר סבא: ₪8.50</small></div>
       </div>
       <div class="prices">₪3.50 <span class="chip good">-143%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/233/1018/front_he.4.400.jpg" alt="מים מינירלים נביעות" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290002331018&from=keshet-019">מים מינירלים נביעות</a><small>לעומת דור אלון — כפר סבא: ₪8.90</small></div>
+      </div>
+      <div class="prices">₪3.90 <span class="chip good">-128%</span></div>
     </div></section>
 
   <h2 class="section-title">הכי יקר כאן</h2>
@@ -335,7 +335,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">20,230 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">20,228 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "20,230 מוצרים בקטלוג הסניף";
+  const defaultHint = "20,228 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

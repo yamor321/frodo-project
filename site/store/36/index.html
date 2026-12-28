@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 35 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 5,512 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 35 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 5,507 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -311,6 +311,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/500/028/992/5440/front_en.18.400.jpg" alt="גין גורדון 700 מ&quot;ל" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=5000289925440&from=36">גין גורדון 700 מ&quot;ל</a><small>לעומת יוחננוף — כפר סבא: ₪69.90</small></div>
+      </div>
+      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪116.90</span> <span class="ltr">₪100.00</span> <span class="chip good">מבצע עד 02.01.2027</span> <span class="chip warm">+67%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
         <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290112964601&from=36">רוטב סצואן אסם 360</a><small>לעומת יוחננוף — כפר סבא: ₪11.90</small></div>
       </div>
@@ -323,19 +331,11 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=4820077162014&from=36">*מבצע* מאגדת גלידת ש</a><small>לעומת יוחננוף — כפר סבא: ₪19.90</small></div>
       </div>
       <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪32.90</span> <span class="ltr">₪21.90</span> <span class="chip good">מבצע עד 02.01.2027</span> <span class="chip warm">+65%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290002511236&from=36">*מבצע* בולגרית  מעוד</a><small>לעומת יוחננוף — כפר סבא: ₪45.00</small></div>
-      </div>
-      <div class="prices">₪73.00 <span class="chip warm">+62%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">5,738 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">5,735 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "5,738 מוצרים בקטלוג הסניף";
+  const defaultHint = "5,735 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

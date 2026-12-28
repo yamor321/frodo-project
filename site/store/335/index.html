@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 35 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,696 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 35 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 2,697 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -216,6 +216,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290121290302&from=335">אל די ארוך חפיסה</a><small>לעומת דור אלון — טשרניחובסקי כ&quot;ס: ₪39.00</small></div>
       </div>
       <div class="prices">₪38.00 <span class="chip good">-3%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=4895151823976&from=335">זנגז ציפ גט ZL-30 *</a><small>לעומת שופרסל — אקספרס כפר סבא דוכיפת: ₪20.90</small></div>
+      </div>
+      <div class="prices">₪20.90 <span class="chip good">-0%</span></div>
     </div>
 
     <div class="card spread">
@@ -280,22 +288,22 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290112346797&from=335">יוגורט אקטיביה שיבולת שועל ושזיף 150 גרם</a><small>לעומת שוק העיר — כפר סבא מזרח: ₪4.80</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290019750857&from=335">גל ניקוי אסלה לימון60מ&quot;ל</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪5.90</small></div>
       </div>
-      <div class="prices">₪6.50 <span class="chip warm">+35%</span></div>
+      <div class="prices">₪7.90 <span class="chip warm">+34%</span></div>
     </div>
 
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290019750857&from=335">גל ניקוי אסלה לימון60מ&quot;ל</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪5.90</small></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290014648081&from=335">10סכין גילוח חדפLA BELLE</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪9.90</small></div>
       </div>
-      <div class="prices">₪7.90 <span class="chip warm">+34%</span></div>
+      <div class="prices">₪12.90 <span class="chip warm">+30%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">2,761 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">2,762 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -393,7 +401,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "2,761 מוצרים בקטלוג הסניף";
+  const defaultHint = "2,762 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
