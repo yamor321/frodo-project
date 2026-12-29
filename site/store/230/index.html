@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 49 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,484 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 49 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,475 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -216,6 +216,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290000987255&from=230">תפוח פינקליידי ארגנטינה*</a><small>לעומת שופרסל — אקספרס נחשון כפר סבא: ₪22.90</small></div>
       </div>
       <div class="prices">₪19.90 <span class="chip good">-15%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=50000577965&from=230">טייסטי נתחי עוף כבד156ג</a><small>לעומת שוק העיר — כפר סבא מזרח: ₪7.90</small></div>
+      </div>
+      <div class="prices">₪6.90 <span class="chip good">-14%</span></div>
     </div>
 
     <div class="card spread">
@@ -256,14 +264,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290019297420&from=230">מעדן תות שדה100%פרי284ג</a><small>לעומת שופרסל — אקספרס הכרמל כפר סבא: ₪10.90</small></div>
       </div>
       <div class="prices">₪9.90 <span class="chip good">-10%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290002967071&from=230">פילה הרינג כבוש</a><small>לעומת שופרסל — אקספרס הכרמל כפר סבא: ₪21.90</small></div>
-      </div>
-      <div class="prices">₪19.90 <span class="chip good">-10%</span></div>
     </div></section>
 
   <h2 class="section-title">הכי יקר כאן</h2>
@@ -287,10 +287,10 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290004554354&from=230">גלידה פנטסיה שוקו ונ</a><small>לעומת יוחננוף — כפר סבא: ₪24.90</small></div>
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/001/559/7326/front_he.9.400.jpg" alt="מאגדת עשיריית קרחוני" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290015597326&from=230">מאגדת עשיריית קרחוני</a><small>לעומת יוחננוף — כפר סבא: ₪25.90</small></div>
       </div>
-      <div class="prices">₪36.90 <span class="chip warm">+48%</span></div>
+      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪37.90</span> <span class="ltr">₪32.90</span> <span class="chip good">מבצע עד 02.01.2027</span> <span class="chip warm">+46%</span></div>
     </div>
 
     <div class="card spread">
@@ -335,7 +335,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">4,634 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">4,624 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "4,634 מוצרים בקטלוג הסניף";
+  const defaultHint = "4,624 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
