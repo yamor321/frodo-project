@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 54 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 3,984 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 54 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 3,885 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -288,22 +288,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290003121090&from=shukhair-011">ארוחת נודלס בטעם ירק</a><small>לעומת רמי לוי — כפר סבא: ₪2.50</small></div>
-      </div>
-      <div class="prices">₪4.90 <span class="chip warm">+96%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/000/006/0415/front_he.5.400.jpg" alt="לזניה פרפקטו 500 גרם" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=7290000060415&from=shukhair-011">לזניה פרפקטו 500 גרם</a><small>לעומת רמי לוי — כפר סבא: ₪9.90</small></div>
-      </div>
-      <div class="prices">₪17.90 <span class="chip warm">+81%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290020431011&from=shukhair-011">שעועית ירוקה שלמה קפ</a><small>לעומת רמי לוי — כפר סבא: ₪9.90</small></div>
       </div>
       <div class="prices">₪17.90 <span class="chip warm">+81%</span></div>
@@ -315,6 +299,14 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=4800888219534&from=shukhair-011">דאב דאו סטיק אוריגינ</a><small>לעומת יוחננוף — כפר סבא: ₪14.90</small></div>
       </div>
       <div class="prices">₪25.90 <span class="chip warm">+74%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290020431004&from=shukhair-011">שעועית ירוקה חתוכה ק</a><small>לעומת רמי לוי — כפר סבא: ₪9.90</small></div>
+      </div>
+      <div class="prices">₪16.90 <span class="chip warm">+71%</span></div>
     </div>
 
     <div class="card spread">
@@ -331,11 +323,19 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290002026587&from=shukhair-011">ופל בלגי בראנץ קפוא</a><small>לעומת רמי לוי — כפר סבא: ₪12.90</small></div>
       </div>
       <div class="prices">₪21.90 <span class="chip warm">+70%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290010748860&from=shukhair-011">קרם ידיים וציפורניים</a><small>לעומת יוחננוף — כפר סבא: ₪11.90</small></div>
+      </div>
+      <div class="prices">₪19.90 <span class="chip warm">+67%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">5,919 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">5,780 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "5,919 מוצרים בקטלוג הסניף";
+  const defaultHint = "5,780 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
