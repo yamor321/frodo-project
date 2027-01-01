@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 80 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 6,569 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 80 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 6,589 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -296,14 +296,6 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
     <div class="card spread">
       <div class="info">
         <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=8714789218465&from=yohananof-024">2 מברשות קולגייט סופט</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪17.90</small></div>
-      </div>
-      <div class="prices">₪24.90 <span class="chip warm">+39%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290009077667&from=yohananof-024">מלפפון/ירקות במשקל</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪35.00</small></div>
       </div>
       <div class="prices">₪45.00 <span class="chip warm">+29%</span></div>
@@ -331,11 +323,19 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7297488098169&from=yohananof-024">קמח תירס 500 גרם דגש</a><small>לעומת רמי לוי — כפר סבא: ₪10.90</small></div>
       </div>
       <div class="prices">₪12.90 <span class="chip warm">+18%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=6925621678558&from=yohananof-024">כוסיות שמן זית נוזלי 44י</a><small>לעומת שופרסל — יוניברס גזית כ&quot;ס- ויצמן: ₪34.90</small></div>
+      </div>
+      <div class="prices">₪39.90 <span class="chip warm">+14%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">11,737 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">11,725 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "11,737 מוצרים בקטלוג הסניף";
+  const defaultHint = "11,725 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");

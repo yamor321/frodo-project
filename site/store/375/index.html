@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 22 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,010 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 22 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,005 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -263,7 +263,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="thumb empty">—</div>
         <div class="name"><a href="/frodo-project/product/?code=7290114659949&from=375">מסכת פנים חד פעמי 50 יח</a><small>לעומת וולט מרקט — וולט מרקט | כפר סבא: ₪9.90</small></div>
       </div>
-      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪9.90</span> <span class="ltr">₪3.96</span> <span class="chip good">מבצע עד 01.01.2027</span> <span class="chip good">-0%</span></div>
+      <div class="prices">₪9.90 <span class="chip good">-0%</span></div>
     </div></section>
 
   <h2 class="section-title">הכי יקר כאן</h2>
@@ -327,15 +327,15 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=4067700014849&from=375">יגרמייסטר 700 מ&quot;ל</a><small>לעומת יוחננוף — כפר סבא: ₪69.90</small></div>
+        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/011/156/6127/front_en.3.400.jpg" alt="*מבצע* אוראו מיני סנ" loading="lazy"></div>
+        <div class="name"><a href="/frodo-project/product/?code=7290111566127&from=375">*מבצע* אוראו מיני סנ</a><small>לעומת יוחננוף — כפר סבא: ₪17.90</small></div>
       </div>
-      <div class="prices"><span class="ltr" style="text-decoration:line-through;color:var(--ink-muted);font-weight:400;">₪114.90</span> <span class="ltr">₪89.90</span> <span class="chip good">מבצע עד 02.01.2027</span> <span class="chip warm">+64%</span></div>
+      <div class="prices">₪28.90 <span class="chip warm">+61%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">4,144 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">4,139 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "4,144 מוצרים בקטלוג הסניף";
+  const defaultHint = "4,139 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
