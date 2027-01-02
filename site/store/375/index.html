@@ -197,7 +197,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   </div>
   
   
-  <div class="storecard"><span class="score">מדד חיסכון: 22 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,005 מוצרים משותפים</span></div>
+  <div class="storecard"><span class="score">מדד חיסכון: 23 מתוך 100 (ככל שגבוה יותר -- זול יותר) · 4,027 מוצרים משותפים</span></div>
 
   <h2 class="section-title">הכי משתלם כאן</h2>
   <p class="section-sub">מוצרים שהמחיר בסניף הזה נמוך משמעותית לעומת סניפים אחרים, על אותו ברקוד בדיוק.</p>
@@ -279,6 +279,22 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
 
     <div class="card spread">
       <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290112964564&from=375">רוטב אלף האיים לייט</a><small>לעומת רמי לוי — כפר סבא: ₪8.90</small></div>
+      </div>
+      <div class="prices">₪16.90 <span class="chip warm">+90%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
+        <div class="thumb empty">—</div>
+        <div class="name"><a href="/frodo-project/product/?code=7290018394144&from=375">בצלצלי איזי שאלוט חו</a><small>לעומת רמי לוי — כפר סבא: ₪8.90</small></div>
+      </div>
+      <div class="prices">₪15.90 <span class="chip warm">+79%</span></div>
+    </div>
+
+    <div class="card spread">
+      <div class="info">
         <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/607/320/1410/front_en.3.400.jpg" alt="נודלס בינוני 400ג FU" loading="lazy"></div>
         <div class="name"><a href="/frodo-project/product/?code=7296073201410&from=375">נודלס בינוני 400ג FU</a><small>לעומת שופרסל — דיל שבירו כפר סבא: ₪6.90</small></div>
       </div>
@@ -315,27 +331,11 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
         <div class="name"><a href="/frodo-project/product/?code=7290000313290&from=375">נודלס אטריות מסולסלו</a><small>לעומת רמי לוי — כפר סבא: ₪8.90</small></div>
       </div>
       <div class="prices">₪14.90 <span class="chip warm">+67%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb empty">—</div>
-        <div class="name"><a href="/frodo-project/product/?code=7290010650040&from=375">פטריות שיטאקי חוות ת</a><small>לעומת רמי לוי — כפר סבא: ₪8.90</small></div>
-      </div>
-      <div class="prices">₪14.90 <span class="chip warm">+67%</span></div>
-    </div>
-
-    <div class="card spread">
-      <div class="info">
-        <div class="thumb"><img src="https://images.openfoodfacts.org/images/products/729/011/156/6127/front_en.3.400.jpg" alt="*מבצע* אוראו מיני סנ" loading="lazy"></div>
-        <div class="name"><a href="/frodo-project/product/?code=7290111566127&from=375">*מבצע* אוראו מיני סנ</a><small>לעומת יוחננוף — כפר סבא: ₪17.90</small></div>
-      </div>
-      <div class="prices">₪28.90 <span class="chip warm">+61%</span></div>
     </div></section>
 
   <h2 class="section-title">חיפוש מוצר בסניף הזה</h2>
   <input id="searchBox" type="text" placeholder="הקלד שם מוצר, למשל חלב או שוקולד..." autocomplete="off" aria-label="חיפוש מוצר בקטלוג הסניף">
-  <div id="searchHint" aria-live="polite">4,139 מוצרים בקטלוג הסניף</div>
+  <div id="searchHint" aria-live="polite">4,161 מוצרים בקטלוג הסניף</div>
   <div id="searchResults" aria-live="polite"></div>
 
   <footer class="sitefoot">
@@ -433,7 +433,7 @@ section.list{ display:flex; flex-direction:column; gap:12px; }
   const box = document.getElementById("searchBox");
   const results = document.getElementById("searchResults");
   const hint = document.getElementById("searchHint");
-  const defaultHint = "4,139 מוצרים בקטלוג הסניף";
+  const defaultHint = "4,161 מוצרים בקטלוג הסניף";
 
   function escHtml(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
